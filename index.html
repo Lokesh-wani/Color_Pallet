@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorpallet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <input type="color" id="color" value="#ffffff"> -->
+     <div class="card">
+        <h1>Color Palette</h1>
+        <p class="subtitle">Pick a color to preview & copy codes</p>
+
+        <div class="picker-wrapper" title="Click to pick a color">
+            <input type="color" id="color" value="#3b82f6">
+        </div>
+
+        <div class="codes">
+            <div class="code-box">
+                <span id="hex-val">#3B82F6</span>
+                <button class="copy-btn" data-target="hex-val">Copy HEX</button>
+            </div>
+            <div class="code-box">
+                <span id="rgb-val">rgb(59, 130, 246)</span>
+                <button class="copy-btn" data-target="rgb-val">Copy RGB</button>
+            </div>
+        </div>
+
+        <p class="presets-label">Quick Presets</p>
+        <div class="presets">
+            <button class="swatch" style="background: #ef4444;" data-color="#ef4444" aria-label="Red"></button>
+            <button class="swatch" style="background: #f59e0b;" data-color="#f59e0b" aria-label="Amber"></button>
+            <button class="swatch" style="background: #10b981;" data-color="#10b981" aria-label="Emerald"></button>
+            <button class="swatch" style="background: #3b82f6;" data-color="#3b82f6" aria-label="Blue"></button>
+            <button class="swatch" style="background: #8b5cf6;" data-color="#8b5cf6" aria-label="Violet"></button>
+            <button class="swatch" style="background: #1e293b;" data-color="#1e293b" aria-label="Slate"></button>
+        </div>
+
+        <button class="random-btn" id="random-btn">Random Color</button>
+    </div>
+<script src="app.js"></script>
+</body>
+</html>
