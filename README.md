@@ -22,7 +22,7 @@ No build tools, frameworks, or package installations are required.
 
 Clone or download this repository:
 
-git clone 
+git clone https://github.com/Lokesh-wani/Color_Pallet
 
 
 Open the project folder:
@@ -46,8 +46,10 @@ color-palette/
 ├── colorpallet.html    # Complete self-contained HTML, CSS, and JS file
 └── README.md           # Project documentation
 
-Screenshot
+**Screenshot**
 <img width="1920" height="1080" alt="Screenshot (21)" src="https://github.com/user-attachments/assets/81dba676-8b80-4287-8746-91ced366289a" />
+
+<img width="1920" height="1080" alt="Screenshot (23)" src="https://github.com/user-attachments/assets/c5d272bf-9073-4d17-bc37-845c738763d4" />
 
 
 
